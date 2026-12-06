@@ -154,8 +154,11 @@ const chip = (active) => active
 
 <style scoped>
 /* ---- Bandeau d'accueil -------------------------------------------------
-   Pour une vraie photo : déposez une image dans  public/hero.jpg
-   (sans image, le dégradé « mer » + les vagues ci-dessous s'affichent). */
+   Photo : « Dark ocean waves with golden light reflections » — katsuma tanaka, Unsplash
+   (licence Unsplash, usage libre) https://unsplash.com/photos/BT6AXIbfIYo
+   Alternative : https://images.unsplash.com/photo-1761610072560-eb91bfd2c16b (NAT, Unsplash)
+   Ordre des calques : 1) teinte + dégradés  2) public/hero.jpg si vous en déposez une
+   3) photo Unsplash  4) vagues + dégradé « mer » si aucune image ne se charge. */
 .hero {
   position: relative;
   min-height: 560px;
@@ -169,7 +172,9 @@ const chip = (active) => active
   background-position: center;
   background-image:
     linear-gradient(90deg, rgba(5, 24, 36, 0.6) 0%, rgba(5, 24, 36, 0.2) 55%, rgba(5, 24, 36, 0) 100%),
+    linear-gradient(180deg, rgba(10, 48, 64, 0.38) 0%, rgba(8, 36, 50, 0.5) 100%),
     url('/hero.jpg'),
+    url('https://images.unsplash.com/photo-1761399876992-8c8f295ea60e?fm=jpg&q=75&w=2200&auto=format&fit=crop&ixlib=rb-4.1.0'),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 560' preserveAspectRatio='none'%3E%3Cpath d='M0 300C180 255 340 345 560 300S980 245 1180 300 1500 335 1600 295V560H0Z' fill='rgba(255,255,255,.05)'/%3E%3Cpath d='M0 370C220 330 400 410 640 365S1040 320 1260 370 1500 400 1600 360V560H0Z' fill='rgba(8,34,48,.35)'/%3E%3Cpath d='M0 440C260 405 460 475 700 435S1100 400 1320 445 1500 470 1600 440V560H0Z' fill='rgba(4,22,32,.45)'/%3E%3C/svg%3E"),
     radial-gradient(ellipse 55% 75% at 100% 0%, rgba(232, 214, 206, 0.9), rgba(232, 214, 206, 0) 70%),
     linear-gradient(180deg, #7f8b88 0%, #4b616a 24%, #1d4455 52%, #0d2d3b 100%);
