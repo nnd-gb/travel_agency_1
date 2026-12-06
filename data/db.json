@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "agency": "Terre & Mer",
+  "users": [
+    {
+      "id": "u-admin",
+      "role": "admin",
+      "name": "Marc Lefèvre",
+      "title": "Responsable agence",
+      "email": "admin@terremer.fr",
+      "password": "admin123"
+    },
+    {
+      "id": "u-test-admin",
+      "role": "admin",
+      "name": "Marc Lefèvre",
+      "title": "Responsable agence",
+      "email": "test@ter.fr",
+      "password": "admin123"
+    },
+    {
+      "id": "u-camille",
+      "role": "client",
+      "name": "Camille Laurent",
+      "email": "camille.laurent@mail.fr",
+      "password": "client123",
+      "favorites": [
+        "santorini"
+      ]
+    },
+    {
+      "id": "u-antoine",
+      "role": "client",
+      "name": "Antoine Mercier",
+      "email": "a.mercier@atelier-lyon.fr",
+      "password": "client123",
+      "favorites": []
+    },
+    {
+      "id": "u-sophie",
+      "role": "client",
+      "name": "Sophie Moreau",
+      "email": "sophie.moreau@proton.me",
+      "password": "client123",
+      "favorites": []
+    },
+    {
+      "id": "u-claire",
+      "role": "client",
+      "name": "Claire Dubois",
+      "email": "claire.dubois@mail.fr",
+      "password": "client123",
+      "favorites": []
+    },
+    {
+      "id": "u-julien",
+      "role": "client",
+      "name": "Julien Bernard",
+      "email": "julien.bernard@mail.fr",
+      "password": "client123",
+      "favorites": []
+    }
+  ],
+  "packages": [
+    {
+      "id": "kyoto",
+      "title": "Kyoto & les Alpes Japonaises",
+      "country": "Japon",
+      "category": "Culture",
+      "durationDays": 10,
+      "price": 3290,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrDDXo4V_oSjLFfxynMKWgSDE-7gy9amXiBQV5d3-6l_qQZEFalFbfCf6wsfRzWKUeRblyuEVRxJZ9iPxu7tf2DSsb7sKtJV9raaQ601nDcxXCO5pXUJ4FxJItX7OEkc5DSnIWARgp2_mlj28PTUYwcKC2XJBaR7T28TCioFC_P6OSX-P6UQfFUXDorOABJEVq9D4BDcruQ1BW5jHm7DkU3dyGwUvJoUDCjJxCm50y3oNv-a",
+      "description": "Ryokans traditionnels, sanctuaires de Nara et traversée panoramique jusqu’à Takayama avec guide francophone.",
+      "highlights": [
+        "Nuits en ryokan avec dîner kaiseki",
+        "Sanctuaires et daims de Nara",
+        "Marchés matinaux de Takayama",
+        "Guide francophone tout au long du séjour"
+      ],
+      "itinerary": [
+        {
+          "label": "Jours 1–3",
+          "text": "Kyoto : temples, quartier de Gion et cérémonie du thé"
+        },
+        {
+          "label": "Jours 4–5",
+          "text": "Nara et Osaka : sanctuaires, street food et château"
+        },
+        {
+          "label": "Jours 6–8",
+          "text": "Alpes japonaises : Takayama et villages de Shirakawa-go"
+        },
+        {
+          "label": "Jours 9–10",
+          "text": "Kanazawa, jardins de Kenrokuen et retour"
+        }
+      ],
+      "departures": [
+        {
+          "id": "kyoto-2027-05-14",
+          "date": "2027-05-14",
+          "spots": 6
+        },
+        {
+          "id": "kyoto-2027-06-18",
+          "date": "2027-06-18",
+          "spots": 8
+        },
+        {
+          "id": "kyoto-2027-09-10",
+          "date": "2027-09-10",
+          "spots": 10
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "marrakech",
+      "title": "Marrakech & Haut Atlas",
+      "country": "Maroc",
+      "category": "Gastronomie",
+      "durationDays": 6,
+      "price": 1650,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrBecrs-aoDPMkibk6VUjdEfn8afsKFtw5vUqPaG4BXpJx3K2E6W6nPrvPfjdep0-8cBV3yOKIgJ_cyD9kwEchO9QIJ4jJRuvKUQjalGX85-Zey8Xfu_pJ2ltRGLYBlYMj8c0ZQd9c0_XTI12DLPzWIwdmDcQ07hbcrJ_aoyVA5Rgsp40DBwFJJMDysqhJQQ4pmL0mN07GJNYEAXgNyVIMr69Uqk5ik2580NfoVY9uiTabTe-sCb3A",
+      "description": "Séjour en riad confidentiel, ateliers culinaires dans la médina et échappée privée vers les vallées berbères.",
+      "highlights": [
+        "Riad de charme au cœur de la médina",
+        "Atelier de cuisine avec un chef local",
+        "Journée privée dans la vallée de l’Ourika",
+        "Dîner sous les étoiles dans le désert d’Agafay"
+      ],
+      "itinerary": [
+        {
+          "label": "Jours 1–2",
+          "text": "Marrakech : médina, souks et jardin Majorelle"
+        },
+        {
+          "label": "Jour 3",
+          "text": "Atelier culinaire et marché aux épices"
+        },
+        {
+          "label": "Jours 4–5",
+          "text": "Haut Atlas : vallées berbères et déjeuner chez l’habitant"
+        },
+        {
+          "label": "Jour 6",
+          "text": "Matinée libre et transfert aéroport"
+        }
+      ],
+      "departures": [
+        {
+          "id": "marrakech-2027-05-22",
+          "date": "2027-05-22",
+          "spots": 4
+        },
+        {
+          "id": "marrakech-2027-06-26",
+          "date": "2027-06-26",
+          "spots": 8
+        },
+        {
+          "id": "marrakech-2027-10-02",
+          "date": "2027-10-02",
+          "spots": 6
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "santorini",
+      "title": "Santorin & Cyclades Secrètes",
+      "country": "Grèce",
+      "category": "Littoral",
+      "durationDays": 7,
+      "price": 2180,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrCnmPj9K0oWWqqr49FeHY9-ANHvdh24pe3IJ7NfwcB_o8yuVUkx5VwGLNXx-E8b7M8xcDcZ8XDbshoRyj3yvYfz3Ko_yFYi9P_3-IRbB6z43JBM8tPbITMYVYfv4-DnxF3vYdVW8ne4L1p6vgKSJeczEW_rSooW2hsIF2S_nNL6mkU5p9HJ3qtSaV8cCzQBuUj1e3G6cbyFCI5nf0RofZKFyFRCCfcmVTG1XkjAVpf1MaYNVa5r",
+      "description": "Navigation en catamaran vers Milos, dégustation de vins volcaniques et terrasses face à la caldeira.",
+      "highlights": [
+        "Journée en catamaran vers Milos",
+        "Dégustation de vins volcaniques d’Assyrtiko",
+        "Hôtel troglodyte face à la caldeira",
+        "Coucher de soleil à Oia"
+      ],
+      "itinerary": [
+        {
+          "label": "Jours 1–3",
+          "text": "Santorin : Fira, Oia et domaines viticoles"
+        },
+        {
+          "label": "Jours 4–5",
+          "text": "Navigation vers Milos : criques et villages de pêcheurs"
+        },
+        {
+          "label": "Jours 6–7",
+          "text": "Retour à Santorin et temps libre"
+        }
+      ],
+      "departures": [
+        {
+          "id": "santorini-2027-06-04",
+          "date": "2027-06-04",
+          "spots": 8
+        },
+        {
+          "id": "santorini-2027-07-09",
+          "date": "2027-07-09",
+          "spots": 10
+        },
+        {
+          "id": "santorini-2027-09-17",
+          "date": "2027-09-17",
+          "spots": 6
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "patagonie",
+      "title": "Patagonie Australe & Glaciers",
+      "country": "Chili & Argentine",
+      "category": "Nature",
+      "durationDays": 14,
+      "price": 4450,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrBTWAKkMAKYp5ETLVrREwYQhvnS439TNH9mheFY99eSTXe7AVUuOXXk4QlN4jWaSG7Izpi3MHT64h-owYzLXe4dlOuqWcEdakRjUXo8FpIC8Kv4VZUTYgsCXOD_y5UU5gD1-elSroPL5MuK_aEN_9acstOD6Wv-AVVNCYd9VBF14O18ZvNed0XslbNMJZZTv-AOxVfWQP0pX_nxFj5AiTpRQzh2NavtVmiJLhbXm5aTS8UFSb1R",
+      "description": "Randonnées guidées à Torres del Paine, navigation sur le lac Argentino et lodges au pied des sommets.",
+      "highlights": [
+        "Trek guidé au pied des Torres del Paine",
+        "Navigation devant le glacier Perito Moreno",
+        "Lodges de caractère en pleine nature",
+        "Groupe limité à 12 voyageurs"
+      ],
+      "itinerary": [
+        {
+          "label": "Jours 1–2",
+          "text": "Santiago puis Punta Arenas"
+        },
+        {
+          "label": "Jours 3–8",
+          "text": "Torres del Paine : randonnées et lodges"
+        },
+        {
+          "label": "Jours 9–12",
+          "text": "El Calafate : lac Argentino et glaciers"
+        },
+        {
+          "label": "Jours 13–14",
+          "text": "Ushuaïa et retour"
+        }
+      ],
+      "departures": [
+        {
+          "id": "patagonie-2027-10-12",
+          "date": "2027-10-12",
+          "spots": 5
+        },
+        {
+          "id": "patagonie-2027-11-09",
+          "date": "2027-11-09",
+          "spots": 8
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "toscane",
+      "title": "Toscane & Val d’Orcia",
+      "country": "Italie",
+      "category": "Gastronomie",
+      "durationDays": 5,
+      "price": 1490,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrAjr7erHFsT5g3_bxfip53o8kNa0W09Ymdt9-Q5o3vQuHjYRe9-J3WBFT62QuJaoRpr0EzxmqD__FLcUnfpkET2RL1ml9PxKWUXQ6Se8aQRyr9nUtr3WmNikoUeXK1Wx214nkcNBvd-yv3NIdtlxuSQr0Ee8cGJMo28mQZz31cKe8RkJEpQpGMGnVlxhrX5ZdaCPnVnm1vYGcTGA-lFxGkjlsWDjSS_pna7Wv-IZmos64mPWbQ",
+      "description": "Demeures historiques entre Sienne et Montalcino, dégustations de Brunello et visites privées d’ateliers.",
+      "highlights": [
+        "Demeure historique entre Sienne et Montalcino",
+        "Dégustations de Brunello en cave privée",
+        "Visites d’ateliers d’artisans",
+        "Cours de cuisine toscane"
+      ],
+      "itinerary": [
+        {
+          "label": "Jour 1",
+          "text": "Arrivée à Florence et route vers Sienne"
+        },
+        {
+          "label": "Jours 2–3",
+          "text": "Val d’Orcia : Pienza, Montepulciano et caves"
+        },
+        {
+          "label": "Jours 4–5",
+          "text": "Montalcino, atelier culinaire et retour"
+        }
+      ],
+      "departures": [
+        {
+          "id": "toscane-2027-05-29",
+          "date": "2027-05-29",
+          "spots": 9
+        },
+        {
+          "id": "toscane-2027-09-25",
+          "date": "2027-09-25",
+          "spots": 10
+        },
+        {
+          "id": "toscane-2027-10-16",
+          "date": "2027-10-16",
+          "spots": 6
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "islande",
+      "title": "Fjords de l’Ouest & Islande",
+      "country": "Islande",
+      "category": "Nature",
+      "durationDays": 9,
+      "price": 2890,
+      "image": "https://lh3.googleusercontent.com/aida/ALJJyrChAi1lAgToj6H8rFsLysPp4afCA-MhQclVehysAGL65vQhMZJHN43UyZrYCoqMXNT9UDaLEJHotJ1i4d8lQlLnVGbho_3eNZPTZl2uc_8S1NC2mr-ul3eogcljs5fj75SvEIo8DB1sEVksuz_yyzrZJ5mDsxx-NMfwfVmniP1vxCFwGbfvISefuxAwvAFdVUqW352uJw8wFBq9tE5giZN8QHhY9R9DVGk_5MsISInVOdOlvCs",
+      "description": "Sources géothermales isolées, falaises basaltiques de Látrabjarg et observation de la faune arctique.",
+      "highlights": [
+        "Sources chaudes isolées des fjords de l’Ouest",
+        "Falaises de Látrabjarg et macareux",
+        "Observation de la faune arctique",
+        "Guide-naturaliste francophone"
+      ],
+      "itinerary": [
+        {
+          "label": "Jours 1–2",
+          "text": "Reykjavik et péninsule de Snæfellsnes"
+        },
+        {
+          "label": "Jours 3–6",
+          "text": "Fjords de l’Ouest : falaises, cascades et sources chaudes"
+        },
+        {
+          "label": "Jours 7–9",
+          "text": "Cercle d’Or et Lagon bleu"
+        }
+      ],
+      "departures": [
+        {
+          "id": "islande-2027-06-19",
+          "date": "2027-06-19",
+          "spots": 3
+        },
+        {
+          "id": "islande-2027-07-24",
+          "date": "2027-07-24",
+          "spots": 8
+        },
+        {
+          "id": "islande-2027-08-14",
+          "date": "2027-08-14",
+          "spots": 10
+        }
+      ],
+      "published": true
+    }
+  ],
+  "bookings": [
+    {
+      "ref": "TM-2027-0439",
+      "userId": "u-claire",
+      "travelerName": "Claire Dubois",
+      "packageId": "toscane",
+      "packageTitle": "Toscane & Val d’Orcia",
+      "departureId": "toscane-2027-05-29",
+      "departureDate": "2027-05-29",
+      "guests": 4,
+      "pricePerPerson": 1490,
+      "total": 5960,
+      "status": "Confirmée",
+      "notes": "",
+      "createdAt": "2026-12-01T08:55:00Z"
+    },
+    {
+      "ref": "TM-2027-0435",
+      "userId": "u-sophie",
+      "travelerName": "Sophie Moreau",
+      "packageId": "santorini",
+      "packageTitle": "Santorin & Cyclades Secrètes",
+      "departureId": "santorini-2027-06-04",
+      "departureDate": "2027-06-04",
+      "guests": 2,
+      "pricePerPerson": 2180,
+      "total": 4360,
+      "status": "En attente",
+      "notes": "",
+      "createdAt": "2026-11-27T11:20:00Z"
+    },
+    {
+      "ref": "TM-2027-0431",
+      "userId": "u-antoine",
+      "travelerName": "Antoine Mercier",
+      "packageId": "patagonie",
+      "packageTitle": "Patagonie Australe & Glaciers",
+      "departureId": "patagonie-2027-10-12",
+      "departureDate": "2027-10-12",
+      "guests": 2,
+      "pricePerPerson": 4450,
+      "total": 8900,
+      "status": "Confirmée",
+      "notes": "",
+      "createdAt": "2026-11-24T16:48:00Z"
+    },
+    {
+      "ref": "TM-2027-0429",
+      "userId": "u-camille",
+      "travelerName": "Camille Laurent",
+      "packageId": "marrakech",
+      "packageTitle": "Marrakech & Haut Atlas",
+      "departureId": "marrakech-2027-05-22",
+      "departureDate": "2027-05-22",
+      "guests": 2,
+      "pricePerPerson": 1650,
+      "total": 3300,
+      "status": "En attente",
+      "notes": "",
+      "createdAt": "2026-11-21T10:05:00Z"
+    },
+    {
+      "ref": "TM-2027-0418",
+      "userId": "u-camille",
+      "travelerName": "Camille Laurent",
+      "packageId": "kyoto",
+      "packageTitle": "Kyoto & les Alpes Japonaises",
+      "departureId": "kyoto-2027-05-14",
+      "departureDate": "2027-05-14",
+      "guests": 2,
+      "pricePerPerson": 3290,
+      "total": 6580,
+      "status": "Confirmée",
+      "notes": "Chambre avec literie japonaise si possible",
+      "createdAt": "2026-11-10T14:30:00Z"
+    },
+    {
+      "ref": "TM-2027-0412",
+      "userId": "u-julien",
+      "travelerName": "Julien Bernard",
+      "packageId": "islande",
+      "packageTitle": "Fjords de l’Ouest & Islande",
+      "departureId": "islande-2027-06-19",
+      "departureDate": "2027-06-19",
+      "guests": 2,
+      "pricePerPerson": 2890,
+      "total": 5780,
+      "status": "Annulée",
+      "notes": "",
+      "createdAt": "2026-11-02T09:12:00Z"
+    }
+  ]
+}
